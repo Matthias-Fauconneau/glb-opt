@@ -120,7 +120,7 @@ fn simplify_glb(
             let settings = SimplifySettings {
                 target_index_count,
                 target_error: error,
-                options: SimplifyOptions::EMPTY,
+                options: SimplifyOptions::LOCK_BORDER,
             };
             let simplified = if preserve_colors {
                 if let Some(colors) = reader.read_colors(0) {
